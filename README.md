@@ -14,6 +14,8 @@ a evaluate agent to evaluate the marketing effecttion.
 
 generate a marketing analysis report base on upload marketing file.
 
+https://github.com/bobofueeeee/AI_Marketing_evaluation_agent/blob/main/GIF-MARKETING_ON_FILE.gif
+
 
 
 ![GIF-MARKETING_ON_FILE](https://gitee.com/fubob/note-pic/raw/master/image/GIF-MARKETING_ON_FILE.gif)
@@ -21,6 +23,8 @@ generate a marketing analysis report base on upload marketing file.
 
 
 generate a marketing analysis report base on upload marketing url.
+
+https://github.com/bobofueeeee/AI_Marketing_evaluation_agent/blob/main/GIF-MARKETING_ON_URL.gif
 
 
 
